@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Aquafina",
+    "size": "500ml",
+    "price": 20,
+    "image": "https://example.com/images/aquafina.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Mum",
+    "size": "1L",
+    "price": 30,
+    "image": "https://example.com/images/mum.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Spa",
+    "size": "750ml",
+    "price": 25,
+    "image": "https://example.com/images/spa.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Kinley",
+    "size": "500ml",
+    "price": 18,
+    "image": "https://example.com/images/kinley.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Fresh",
+    "size": "1.5L",
+    "price": 35,
+    "image": "https://example.com/images/fresh.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Dasani",
+    "size": "600ml",
+    "price": 22,
+    "image": "https://example.com/images/dasani.jpg"
+  },
+  {
+    "id": 7,
+    "name": "OxyFlow",
+    "size": "1L",
+    "price": 28,
+    "image": "https://example.com/images/oxyflow.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Pran",
+    "size": "2L",
+    "price": 40,
+    "image": "https://example.com/images/pran.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Super Fresh",
+    "size": "500ml",
+    "price": 15,
+    "image": "https://example.com/images/superfresh.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Polar",
+    "size": "1L",
+    "price": 27,
+    "image": "https://example.com/images/polar.jpg"
+  }
+]
